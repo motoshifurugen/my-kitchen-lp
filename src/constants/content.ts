@@ -2,7 +2,7 @@ export const site = {
   nameJa: "わたしの台所図鑑",
   description:
     "静かな料理ジャーナル。台所に立った瞬間をそっと残し、少しずつ自分の台所が好きになるための場所。",
-  url: "https://furugen-island.com/my-kitchen",
+  url: "https://my-kitchen.furugen-island.com/",
   ogImage: "/images/ogp.png",
   twitterCard: "summary_large_image"
 };
