@@ -1,6 +1,6 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://furugen-island.com/my-kitchen",
+  site: "https://my-kitchen.furugen-island.com",
   trailingSlash: "always"
 });
